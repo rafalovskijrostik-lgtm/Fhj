@@ -6,7 +6,7 @@ on:
   push:
     paths:
       - 'MagicOS11_Android_Studio_Project.zip'
-      - '.github/workflows/build.yml'
+      - '.github/workflows/apk.yml'
 
 jobs:
   build:
